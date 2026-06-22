@@ -1,5 +1,7 @@
 Project Architecture & Design Patterns
 
+This harness is configured for a laundry transaction management application deployed to Vercel. The architecture should remain stateless where possible, rely on remote database and cache services, and support distinct admin/user workflows for order and billing management.
+
 To keep the codebase clean, modular, and maintainable, all new feature implementations must strictly adhere to the following architectural patterns.
 
 1. Controller-Service-Repository/Model Pattern

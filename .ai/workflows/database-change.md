@@ -1,5 +1,7 @@
 Workflow: Database Schema Modifications
 
+Domain: Aplikasi Management Transaksi Laundry. Apply these steps when changing or extending the laundry order, customer, payment, or role schema.
+
 Follow these steps when modifying or extending an existing database schema to prevent breaking production environments or dropping live transaction records.
 
 Step 1: Generate a New Migration (Never edit old ones)

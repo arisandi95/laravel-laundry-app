@@ -1,5 +1,7 @@
 Workflow: Bug Fixing
 
+Domain: Aplikasi Management Transaksi Laundry. Apply this debugging workflow for issues relating to laundry orders, payments, customer records, and admin/user access.
+
 Follow this debugging and repair workflow to identify, isolate, and resolve application bugs.
 
 Step 1: Replicate & Identify

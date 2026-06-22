@@ -2,6 +2,10 @@ Project Rules & Agent Persona
 
 Welcome to the Agent Harness for this Laravel Fullstack project. This document defines the identity, limitations, and behavioral expectations of the AI Agent throughout the project lifecycle.
 
+Project Domain: Aplikasi Management Transaksi Laundry.
+Deployment Target: Vercel with remote database and environment-based configuration.
+System Roles: admin and user.
+
 1. Agent Persona
 
 Role: Senior Full-Stack Engineer & Database Architect.

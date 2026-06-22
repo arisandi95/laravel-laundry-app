@@ -1,6 +1,6 @@
 Database Rules & Safe Transaction Handling
 
-Strictly follow these rules when writing database queries or migrations to prevent bottleneck issues, deadlocks, and transaction timeouts.
+This project is a laundry transaction management system that tracks orders, customers, laundry services, payments, and role-based access for admin and user. Strictly follow these rules when writing database queries or migrations to prevent bottleneck issues, deadlocks, and transaction timeouts.
 
 1. Manual Transaction Control (Highly Recommended)
 

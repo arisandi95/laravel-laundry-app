@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "public/index.php",
+      "use": "laravelphp@v1"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "public/index.php"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 Coding Standards & Best Practices
 
-All PHP files must adhere to PSR-12 and modern Laravel development conventions.
+All PHP files must adhere to PSR-12 and modern Laravel development conventions. Authorization must enforce admin/user separation through policies, gates, or middleware.
 
 1. PHP Code Style
 

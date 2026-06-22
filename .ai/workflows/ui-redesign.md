@@ -1,5 +1,7 @@
 Workflow: UI Redesign & Polish
 
+Domain: Aplikasi Management Transaksi Laundry. Use this workflow when designing or polishing interfaces for laundry order management, admin panels, and customer views.
+
 Use this workflow when the user requests visual modifications, dashboard overhauls, or front-end interface enhancements.
 
 Step 1: Mood & Brand Identity Alignment

@@ -1,5 +1,7 @@
 Workflow: Implementing a New Feature
 
+Domain: Aplikasi Management Transaksi Laundry. Use this workflow for new laundry management features such as order tracking, service packages, payment flow, and admin/user dashboards.
+
 Follow this structured step-by-step workflow whenever implementing a brand new feature or module.
 
 Step 1: Requirements & Database Schema Analysis
